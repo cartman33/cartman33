@@ -561,4 +561,6 @@ TOPCIT은 졸업 요건인데도 공부할 방법이 PDF 자료를 내려받아 
   <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white"> yup_paper_33 <!-- instargram -->
   <br>
   <img src="https://img.shields.io/badge/google-4285F4?style=for-the-badge&logo=google&logoColor=white"> a62817641@gmail.com <!-- gmail -->
+  <br>
+  <img src="https://img.shields.io/badge/naver-03C75A?style=for-the-badge&logo=naver&logoColor=white"> nsa0303@naver.com <!-- naver -->
 </div>
