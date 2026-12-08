@@ -22,11 +22,11 @@
 
 ## 1. About Me
 
-- **불편했던 경험을 서비스 아이디어로 바꿉니다.** TOPCIT 준비가 막막했던 경험은 티어와 시즌 랭킹이 있는 학습 플랫폼이 됐고, F1 직관 일정과 LoL 밴픽에서 느낀 답답함은 개인 프로젝트가 됐습니다.
+- **불편했던 경험을 서비스 아이디어로 바꿉니다.** TOPCIT을 연습할 CBT 사이트가 없어서 Topcit on the HOSEO를 만들었고, 1 ~ 3학년 동안 GitHub로 팀 프로젝트를 하며 답답했던 부분을 해결하려고 DevLxp를 만들었습니다.
 - **기획부터 맡습니다.** 대표 프로젝트 네 개 모두에서 기획을 담당했습니다. 무엇을 왜 만드는지 먼저 정리한 뒤, 화면과 흐름을 설계하고 구현으로 넘어갑니다.
 - **프론트엔드를 끝까지 책임집니다.** Topcit on the HOSEO는 프론트엔드 전체를, 안랩클라우드메이트 인턴 프로젝트 DeployHub는 기획 · 디자인 · 프론트엔드를 맡았습니다.
 - **백엔드와 같은 언어로 이야기합니다.** Spring Boot와 Node.js로 개인 프로젝트를 배포까지 완성했고, 팀 프로젝트에서는 백엔드 보조로 참여했습니다.
-- **결과로 인정받았습니다.** Topcit on the HOSEO로 정보통신기획평가원장상을 수상했습니다. (2025.12)
+- **결과로 인정받았습니다.** Topcit on the HOSEO로 정보통신기획평가원장상을 수상했고(2025.12), DevLxp로 모두의 창업 1라운드에 진출했습니다(2026).
 
 <br>
 
@@ -76,6 +76,7 @@
 
 <div align=center>
   <img src="https://img.shields.io/badge/docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white"> <!-- docker -->
+  <img src="https://img.shields.io/badge/aws-%23FF9900.svg?style=for-the-badge&logo=amazonwebservices&logoColor=white"> <!-- aws -->
   <img src="https://img.shields.io/badge/cloudflare-%23F38020.svg?style=for-the-badge&logo=cloudflare&logoColor=white"> <!-- cloudflare -->
   <img src="https://img.shields.io/badge/google%20cloud-%234285F4.svg?style=for-the-badge&logo=googlecloud&logoColor=white"> <!-- google cloud -->
   <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"> <!-- git -->
@@ -97,8 +98,8 @@
 
 | 수준 | 기술 | 근거 프로젝트 |
 |:---|:---|:---|
-| **주력으로 사용** | JavaScript, React, Java, Spring Boot | Topcit on the HOSEO, DeployHub, LoL AI Coach |
-| **프로젝트에 적용** | TypeScript, Tailwind CSS, Vite, MySQL, Elasticsearch, Docker Compose, Node.js, Cloudflare | DeployHub, F1 Podium Predictor, LoL AI Coach |
+| **주력으로 사용** | JavaScript, React, Java, Spring Boot | Topcit on the HOSEO, DeployHub, DevLxp, LoL AI Coach |
+| **프로젝트에 적용** | TypeScript, Tailwind CSS, Vite, Spring Data JPA, MySQL, AWS S3, Elasticsearch, Docker Compose, Node.js, Cloudflare | DeployHub, DevLxp, F1 Podium Predictor, LoL AI Coach |
 | **경험해 본 수준** | Python, Solidity, React Native, Dart | ContractedYouth, F1 Podium Predictor, COC Calculator |
 
 <br>
@@ -107,10 +108,10 @@
 
 | 프로젝트 | 한 줄 소개 | 형태 | 담당 | 기간 |
 |:---|:---|:---:|:---|:---:|
-| [Topcit on the HOSEO](#4-1-topcit-on-the-hoseo) 🏆 | 티어 · 시즌 랭킹으로 동기를 만드는 TOPCIT 학습 플랫폼 | 팀 | 기획, 프론트엔드 전체 | 2025 |
-| [DevLxp](#4-2-devlxp) | 캡스톤디자인 프로젝트 | 팀 | 기획, 백엔드 보조 | 작성 예정 |
+| [Topcit on the HOSEO](#4-1-topcit-on-the-hoseo) 🏆 | 호서대 학생을 위한 TOPCIT CBT 문제 풀이 · 랭킹 플랫폼 | 팀 | 기획, 프론트엔드 전체 | 2025 |
+| [DevLxp](#4-2-devlxp) | GitHub 저장소를 연결하면 push마다 프로젝트를 분석해 리포트 · 로드맵 · 퀘스트로 돌려주는 팀 프로젝트 성장 플랫폼 | 팀 | 기획, 백엔드 보조 | 2026.03 ~ 12 |
 | [ContractedYouth](#4-3-contractedyouth) | 대학생 계약서를 조항 단위로 검토하는 로컬 RAG 서비스 | 팀 | 기획, 백엔드 보조 | 2026.10 ~ 진행 중 |
-| [DeployHub](#4-4-deployhub) | 릴리스 버전과 패키징 JOB을 관리하는 사내 배포 도구 | 인턴 · 팀 | 기획, 디자인, 프론트엔드 | 2026.08 |
+| [DeployHub](#4-4-deployhub) | 릴리스 버전과 패키징 JOB을 관리하는 사내 배포 도구 | 인턴 · 팀 | 기획, 디자인, 프론트엔드 | 2026.07 ~ 08 |
 
 <br>
 
@@ -118,11 +119,11 @@
 
 > 🏆 **정보통신기획평가원장상 수상 (2025.12.19)**
 >
-> 호서대학교 학생을 위한 TOPCIT 문제 풀이 · 시즌 랭킹 학습 플랫폼
+> 호서대학교 학생을 위한 TOPCIT CBT 문제 풀이 · 랭킹 플랫폼
 
 #### ① 프로젝트 설명
 
-TOPCIT은 범위가 넓고 혼자 준비하기 막막한 시험입니다. 실제 평가 영역 6개를 기준으로 문제를 풀고, 영역별 점수를 합산한 티어(Bronze ~ Diamond)와 시즌 랭킹으로 서로의 위치를 확인하면서 꾸준히 풀게 만드는 것을 목표로 기획했습니다.
+TOPCIT을 준비하려 해도 실제 시험처럼 풀어 볼 수 있는 CBT 사이트가 없었습니다. 그래서 직접 만들었습니다. 실제 평가 영역 6개를 기준으로 문제를 풀고, 제출하면 문항별 정답과 정답률을 확인할 수 있으며, 영역별 점수를 합산한 티어(Bronze ~ Diamond)와 시즌 랭킹을 제공합니다.
 
 - **형태 / 담당**: 팀 프로젝트 / 기획, 프론트엔드 전체
 - **기간**: 2025 <!-- TODO(종엽): 정확한 시작 ~ 종료 연월과 팀 인원 -->
@@ -132,7 +133,8 @@ TOPCIT은 범위가 넓고 혼자 준비하기 막막한 시험입니다. 실제
 | 구분 | 링크 |
 |:---|:---|
 | GitHub | https://github.com/cartman33/TopcitOnTheHoseo |
-| 서비스 도메인 | <!-- TODO(종엽): 운영 주소가 있으면 기입 --> 작성 예정 |
+
+<!-- TODO(종엽): 운영 주소가 있으면 "| 서비스 도메인 | 주소 |" 행을 추가해 주세요. -->
 
 #### ③ 사용한 기술 스택
 
@@ -154,7 +156,7 @@ TOPCIT은 범위가 넓고 혼자 준비하기 막막한 시험입니다. 실제
 
 #### ⑤ 담당 역할 및 성과
 
-- 서비스 컨셉(영역별 풀이 + 티어 · 시즌 랭킹)과 화면 흐름을 기획
+- CBT 서비스의 기능 범위(영역별 풀이, 제출 후 리뷰, 티어 · 시즌 랭킹)와 화면 흐름을 기획
 - 메인 · 로그인 · 회원가입 · 비밀번호 재설정 · 문제 풀이 · 랭킹 · 마이페이지 7개 화면과 공통 내비게이션을 포함한 프론트엔드 전체 구현
 - 인증, 문제 풀이, 랭킹, 오류 신고 API를 백엔드와 연동
 - **정보통신기획평가원장상 수상 (2025.12.19)**
@@ -191,52 +193,74 @@ TOPCIT은 범위가 넓고 혼자 준비하기 막막한 시험입니다. 실제
 | 프로젝트 개요 | [README.md](https://github.com/cartman33/TopcitOnTheHoseo/blob/main/README.md) |
 | 프론트엔드 소스 | [frontend/src](https://github.com/cartman33/TopcitOnTheHoseo/tree/main/frontend/src) |
 | 백엔드 구조 | [Topcit-BE/structure.txt](https://github.com/cartman33/TopcitOnTheHoseo/blob/main/Topcit-BE/structure.txt) |
-| 기획서 · 데모 영상 | <!-- TODO(종엽): 기능 정의서, 화면 기획서, 시연 영상 링크 --> 작성 예정 |
+
+<!-- TODO(종엽): 기능 정의서, 화면 기획서, 시연 영상 링크가 있으면 행을 추가해 주세요. -->
 
 <br>
 
 ### 4-2. DevLxp
 
-> 캡스톤디자인 팀 프로젝트
-
-<!-- TODO(종엽): DevLxp는 팀 공용 저장소라 이 세션에서 코드를 확인하지 못했습니다. 아래 "작성 예정" 항목을 채워 주세요. 저장소 주소나 발표 자료를 주시면 다른 프로젝트와 같은 수준으로 정리할 수 있습니다. -->
+> 🚀 **모두의 창업 지원, 1라운드 진출 (2026.08 ~)**
+>
+> GitHub 저장소를 연결하면 push가 들어올 때마다 프로젝트를 분석해 리포트 · 로드맵 · 퀘스트로 돌려주는 팀 프로젝트 성장 플랫폼 (캡스톤디자인)
 
 #### ① 프로젝트 설명
 
-작성 예정
+1 ~ 3학년 동안 GitHub로 팀 프로젝트를 진행하면서 답답했던 부분을 해결하려고 기획했습니다. GitHub App으로 저장소를 연결해 두면, 추적 중인 브랜치에 push가 들어올 때마다 분석 작업이 만들어지고, 그 결과를 프로젝트 개요 · 하이라이트 · 조언 · 스코어카드 · 로드맵으로 보여 줍니다. 여기에 경험치와 랭킹, 퀘스트, 프로젝트에 맞는 학습 콘텐츠 추천, 질문 게시판과 친구 기능을 더했습니다.
+
+<!-- TODO(종엽): "답답했던 부분"이 구체적으로 무엇이었는지 한 문장 추가하면 설득력이 커집니다. 예) 팀원별 진행 상황을 알기 어려웠다, 다음에 무엇을 해야 할지 몰랐다 등 -->
 
 - **형태 / 담당**: 팀 프로젝트(캡스톤디자인) / 기획, 백엔드 보조
-- **기간**: 작성 예정
+- **기간**: 2026.03 ~ 2026.12 (개발 2026.03 ~ 07, 2026.08부터 모두의 창업 지원 · 1라운드 진출)
 
 #### ② GitHub & 도메인
 
 | 구분 | 링크 |
 |:---|:---|
-| GitHub | 작성 예정 |
-| 서비스 도메인 | 작성 예정 |
+| GitHub (메인 서버, 팀 저장소) | https://github.com/Jam759/CapstonDesign_MAIN |
+| 서비스 도메인 | AWS EC2 배포 (GitHub Actions 자동 배포) |
 
 #### ③ 사용한 기술 스택
 
 | 영역 | 기술 |
 |:---|:---|
-| **Frontend** | 작성 예정 |
-| **Backend** | 작성 예정 |
+| **Frontend** | 별도 저장소에서 개발 |
+| **Backend** | Java 21, Spring Boot 3.5, Spring Security, OAuth2 Client(GitHub), JWT, Spring Data JPA, MyBatis, MySQL 8, Redis, springdoc-openapi(Swagger) |
+| **Infra** | AWS EC2 · S3 · SQS, Docker, Docker Compose, GitHub Actions, Nginx |
+| **Observability** | Prometheus, Loki, Alloy, Grafana |
+| **External API** | GitHub App · Webhook, YouTube Data API, K-MOOC |
 
 #### ④ 기능 설명
 
-- 작성 예정
+- **인증**: GitHub OAuth2 로그인, JWT Access / Refresh 토큰(Refresh는 쿠키), 로그아웃 시 Access Token 블랙리스트 처리
+- **GitHub App 연동**: 설치 · 저장소 · 브랜치 조회, Webhook 서명 검증 필터, 이벤트 타입(`installation` · `installation_repositories` · `push` · `pull_request`)별 전략 패턴 처리
+- **분석 파이프라인**: 추적 브랜치에 push → `deliveryId`로 중복 요청 차단 → 분석 Job 생성 → SQS로 분석 워커 서버에 전달. 전송에 실패한 Job은 스케줄러가 재시도
+- **분석 리포트 API**: 프로젝트 개요, 하이라이트, 조언, 스코어카드, 단계 · 마일스톤 단위 로드맵
+- **게이미피케이션**: 경험치와 랭킹, AI 퀘스트 수락 · 거절
+- **학습 라이브러리**: 프로젝트에서 뽑은 키워드로 YouTube · K-MOOC 학습 콘텐츠 추천
+- **알림**: SSE 구독 기반 실시간 알림과 읽음 처리
+- **커뮤니티**: 질문 게시판, 친구 요청, 이미지 업로드
+- **운영**: GitHub Actions에서 이미지를 빌드해 Docker Hub에 올리고 EC2에 배포. 메인 서버와 워커 서버의 로그 · 메트릭을 Grafana 대시보드로 확인
 
 #### ⑤ 담당 역할 및 성과
 
-- 기획
-- 백엔드 보조
+- 팀 프로젝트에서 직접 겪은 불편을 바탕으로 서비스 방향과 기능을 기획
+- **질문 게시판 API 구현**: 목록 페이징(기본 8건), 상세 조회, 작성 · 수정, 내 질문 조회, 답변 작성. 삭제는 `@SQLDelete`를 이용한 소프트 삭제로 처리. Controller → Facade → Service → Repository 계층과 Factory로 팀 구조에 맞춰 작성
+- **이미지 임시 업로드 API 구현**: `multipart/form-data` 수신 → 용도별 용량 검증(프로필 5MB, 게시글 20MB) → UUID 파일명으로 S3 업로드 → 임시 이미지 메타데이터 저장. 게시글 본문의 `![imageId:n]` 토큰을 정규식으로 파싱해 글이 저장될 때 이미지와 게시글을 연결
+- **친구 기능 구현**: 요청 · 수락 · 거절 · 취소 API, 양방향으로 대기 중인 요청이 있는지 검사해 중복 요청 방지
+- 기능 브랜치(`feat/cartman33`)에서 작업해 `dev`로 병합하고, Swagger로 API를 검증
+- 2026.08부터 팀과 함께 **모두의 창업**에 지원해 **1라운드 진출**
 
 #### ⑥ 레퍼런스
 
 | 산출물 | 링크 |
 |:---|:---|
-| 기능 정의 · 페이지 기획서 · DB & API 설계서 | 작성 예정 |
-| 데모 영상 | 작성 예정 |
+| API 설계 (담당 영역) | [QuestionController](https://github.com/Jam759/CapstonDesign_MAIN/blob/main/src/main/java/com/Hoseo/CapstoneDesign/question/controller/QuestionController.java) · [ImageService](https://github.com/Jam759/CapstonDesign_MAIN/blob/main/src/main/java/com/Hoseo/CapstoneDesign/image/service/ImageService.java) · [FriendFacadeImpl](https://github.com/Jam759/CapstonDesign_MAIN/blob/main/src/main/java/com/Hoseo/CapstoneDesign/friend/facade/FriendFacadeImpl.java) |
+| DB 쿼리 매퍼 | [resources/mapper](https://github.com/Jam759/CapstonDesign_MAIN/tree/main/src/main/resources/mapper) |
+| 배포 · 인프라 구성 | [deploy.yml](https://github.com/Jam759/CapstonDesign_MAIN/blob/main/.github/workflows/deploy.yml) · [docker-compose.yml](https://github.com/Jam759/CapstonDesign_MAIN/blob/main/docker-compose.yml) |
+| 로그 · 모니터링 정책 | [observability/README.md](https://github.com/Jam759/CapstonDesign_MAIN/blob/main/observability/README.md) · [LOGGING_POLICY.md](https://github.com/Jam759/CapstonDesign_MAIN/blob/main/observability/LOGGING_POLICY.md) |
+
+<!-- TODO(종엽): 기획서, 모두의 창업 발표 자료, 시연 영상 링크가 있으면 행을 추가해 주세요. -->
 
 <br>
 
@@ -289,7 +313,8 @@ TOPCIT은 범위가 넓고 혼자 준비하기 막막한 시험입니다. 실제
 |:---|:---|
 | 서비스 흐름도 | [app_rag/docs/flowchart](https://github.com/cartman33/contracted-youth/tree/main/app_rag/docs/flowchart) |
 | 파이프라인 설명 · 평가 | [app_rag/README.md](https://github.com/cartman33/contracted-youth/blob/main/app_rag/README.md) · [V2_REPORT.md](https://github.com/cartman33/contracted-youth/blob/main/app_rag/V2_REPORT.md) |
-| 데모 영상 | <!-- TODO(종엽) --> 작성 예정 |
+
+<!-- TODO(종엽): 시연 영상 링크가 있으면 행을 추가해 주세요. -->
 
 <br>
 
@@ -301,10 +326,10 @@ TOPCIT은 범위가 넓고 혼자 준비하기 막막한 시험입니다. 실제
 
 #### ① 프로젝트 설명
 
-배포 담당자가 두 버전 사이의 변경 APP을 비교해 패키징 대상을 고르고, 개발자가 버전별 IMAGE TAG · SQL 스크립트 · 릴리스 노트를 등록하며, 패키징 JOB의 상태와 결과 파일을 추적하는 관리 화면입니다. 안랩클라우드메이트 인턴 기간에 팀으로 개발했습니다.
+배포 담당자가 두 버전 사이의 변경 APP을 비교해 패키징 대상을 고르고, 개발자가 버전별 IMAGE TAG · SQL 스크립트 · 릴리스 노트를 등록하며, 패키징 JOB의 상태와 결과 파일을 추적하는 관리 화면입니다. 안랩클라우드메이트 인턴 2개월 동안 팀으로 개발했습니다.
 
 - **형태 / 담당**: 인턴 팀 프로젝트 / 기획, 디자인, 프론트엔드
-- **기간**: 2026.08 <!-- TODO(종엽): 정확한 인턴 기간과 팀 인원 -->
+- **기간**: 2026.07 ~ 2026.08 (인턴 2개월) <!-- TODO(종엽): 팀 인원 -->
 
 #### ② GitHub & 도메인
 
@@ -345,7 +370,8 @@ TOPCIT은 범위가 넓고 혼자 준비하기 막막한 시험입니다. 실제
 |:---|:---|
 | 변경 사항 · 인수인계 문서 | [HANDOFF_2026-08-21.md](https://github.com/cartman33/DeployHub/blob/main/HANDOFF_2026-08-21.md) |
 | API 연동 계층 | [src/services/api.js](https://github.com/cartman33/DeployHub/blob/main/src/services/api.js) |
-| 화면 기획 · 디자인 · 데모 영상 | <!-- TODO(종엽): 공개 가능 범위 확인 후 Figma 또는 화면 녹화 링크 --> 작성 예정 |
+
+<!-- TODO(종엽): 공개 가능 범위를 확인한 뒤 Figma 또는 화면 녹화 링크가 있으면 행을 추가해 주세요. -->
 
 <br>
 
@@ -454,15 +480,28 @@ TOPCIT은 범위가 넓고 혼자 준비하기 막막한 시험입니다. 실제
 
 | 기간 | 소속 | 내용 |
 |:---|:---|:---|
-| 2026.08 | 안랩클라우드메이트 · 인턴 | 사내 배포 관리 도구 DeployHub 기획 · 디자인 · 프론트엔드 개발 |
+| 2026.07 ~ 2026.08 (2개월) | 안랩클라우드메이트 · 인턴 | 사내 배포 관리 도구 DeployHub 기획 · 디자인 · 프론트엔드 개발 |
 
-<!-- TODO(종엽): 인턴 시작 ~ 종료일을 정확히 적어 주세요. -->
+### 교육
+
+| 기간 | 기관 | 내용 |
+|:---|:---|:---|
+| 2026.10 ~ 2026.12 (약 5주) | 한국공학교육인증원 | 인공지능 교육 과정 이수. 오픈배지 「인공지능 AI Systems & Software (System), AI Applications & Convergence (Application) Integration(호서대학교) 01」 취득 |
 
 ### 자격 · 수상
 
+**2026**
+
 | 일자 | 구분 | 내용 |
 |:---|:---:|:---|
+| 2026.12.07 | 인증 | 한국공학교육인증원 오픈배지 : 인공지능 AI Systems & Software (System), AI Applications & Convergence (Application) Integration |
+| 2026.08 ~ | 창업 | 모두의 창업 지원, 1라운드 진출 (DevLxp) |
 | 2026.03.18 | 자격 | 정보처리기사 필기 합격 |
+
+**2025**
+
+| 일자 | 구분 | 내용 |
+|:---|:---:|:---|
 | 2025.12.19 | 수상 | 정보통신기획평가원장상 (Topcit on the HOSEO) |
 
 <br>
@@ -473,7 +512,7 @@ TOPCIT은 범위가 넓고 혼자 준비하기 막막한 시험입니다. 실제
 
 **"이런 게 있으면 좋겠다"를 "이렇게 만들었다"로 바꾸는 개발자가 되고자 합니다.**
 
-제가 만든 서비스는 모두 직접 겪은 불편에서 시작했습니다. 혼자 준비하기 막막했던 TOPCIT은 티어와 랭킹이 있는 학습 플랫폼이 됐고, 계약서를 읽어도 무엇이 문제인지 모르는 대학생의 처지는 계약 검토 서비스 기획으로 이어졌습니다. 아이디어를 떠올리는 데서 멈추지 않고, 무엇을 왜 만드는지 명세로 정리한 뒤 화면과 코드로 옮기는 과정까지가 제 역할이라고 생각합니다.
+제가 만든 서비스는 모두 직접 겪은 불편에서 시작했습니다. TOPCIT을 연습할 CBT 사이트가 없어서 Topcit on the HOSEO를 만들었고, 1 ~ 3학년 동안 GitHub로 팀 프로젝트를 하며 답답했던 부분은 DevLxp가 됐으며, 계약서를 읽어도 무엇이 문제인지 모르는 대학생의 처지는 계약 검토 서비스 기획으로 이어졌습니다. 아이디어를 떠올리는 데서 멈추지 않고, 무엇을 왜 만드는지 명세로 정리한 뒤 화면과 코드로 옮기는 과정까지가 제 역할이라고 생각합니다.
 
 입사 후에도 사용자의 불편을 먼저 정의하고, 기획과 개발 사이의 간격을 직접 메우며, 결정의 근거를 기록으로 남기는 방식으로 일하겠습니다.
 
@@ -486,11 +525,11 @@ TOPCIT은 범위가 넓고 혼자 준비하기 막막한 시험입니다. 실제
 | 2025.11 ~ 12 | LoL AI Coach : 데이터 수집과 검색 엔진 | 외부 API 호출 제한 대응, Elasticsearch 색인, LLM 프롬프트 설계, Docker Compose |
 | 2026.01 | MyF1 : Spring Boot + React 풀스택 | JPA 엔티티 설계, REST API, 인증 상태 관리 |
 | 2026.03 | 정보처리기사 필기 합격 | 전공 지식 정리 |
+| 2026.03 ~ 12 | DevLxp : 캡스톤디자인, 기획 · 백엔드 보조 | 계층형 백엔드 구조에서의 협업, S3 이미지 업로드, 게시판 · 친구 API 구현. 모두의 창업 1라운드 진출 |
 | 2026.05 ~ 06 | F1 Podium Predictor : 명세 기반 개발 | PRD · SRS 작성, 스마트 컨트랙트와 단위 테스트, 이벤트 기반 동기화, 서버리스 배포 |
-| 2026.08 | 안랩클라우드메이트 인턴 : DeployHub | 실무 요구사항을 화면으로 옮기는 기획 · 디자인, 기능 브랜치 협업, 인수인계 문서 작성 |
+| 2026.07 ~ 08 | 안랩클라우드메이트 인턴 : DeployHub | 실무 요구사항을 화면으로 옮기는 기획 · 디자인, 기능 브랜치 협업, 인수인계 문서 작성 |
 | 2026.10 ~ | ContractedYouth : 팀 프로젝트 | 서비스 기획, 백엔드 보조, 검색 + LLM 파이프라인 구조 이해 |
-
-<!-- TODO(종엽): DevLxp(캡스톤디자인) 기간이 정해지면 위 표에 한 줄 추가해 주세요. -->
+| 2026.10 ~ 12 | 한국공학교육인증원 인공지능 교육 (약 5주) | 인공지능 시스템 · 응용 분야 지식, 오픈배지 취득 |
 
 ### 일하는 방식
 
